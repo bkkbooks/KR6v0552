@@ -1,0 +1,688 @@
+canonical_identifier: bkk:krp/KR6v0552/LC/v1
+canonical_location: https://kanripo.org/bkk/KR6v0552/LC/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 中國佛學源流略講
+  identifiers:
+    krp: KR6v0552
+    cbeta: LC02n0002
+    cbeta_old_id: LC02n0002
+    authorityid: CA0008258
+    json_key: LC0002
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/LC/LC02/LC02n0002.xml
+    old_id: LC02n0002
+  edition:
+    short: LC
+assets:
+  parts:
+  - {seq: 0, filename: KR6v0552_000-LC.yaml, hash: 'sha256:01910a2c28a8d0347435438339f60a9a41d7d91bf0b8f4075fa7d35959910c02'}
+  - {seq: 2, filename: KR6v0552_002-LC.yaml, hash: 'sha256:cf707fdf068f0d22f51073bc98cdc235511a4cf4b51037710057b76c3738c389'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6v0552_000-LC.markers.yaml, hash: 'sha256:09c44ff6d8c54ad6c769515bbf01a9c151ad2ac0f0f42f2e61a683247eb7d4c6'}
+  - {seq: 2, role: markers, filename: assets/KR6v0552_002-LC.markers.yaml, hash: 'sha256:32484c5cf9d9e725caa95a2967630916c0027080db25bbe467dbaa331c300482'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6v0552_LC_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 作者簡介
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0552_LC_000-mulu-2
+    span:
+    - front
+    - 138
+    - 138
+  label: 絕世天資佛學啟蒙
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0552_LC_000-mulu-3
+    span:
+    - front
+    - 559
+    - 559
+  label: 金陵事師創新講學
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0552_LC_000-mulu-4
+    span:
+    - front
+    - 1194
+    - 1194
+  label: 勤奮研究揚名國際
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0552_LC_000-mulu-5
+    span:
+    - front
+    - 1615
+    - 1615
+  label: 著述研究為教忘我
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0552_LC_000-mulu-6
+    span:
+    - front
+    - 2278
+    - 2278
+  label: 振響當世流韻未來
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0552_LC_002-juan-start
+    span:
+    - body
+    - 0
+    - 222838
+  label: 呂澂佛學論著選集卷五
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0552_LC_002-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 中國佛學源流略講
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0552_LC_002-mulu-2
+    span:
+    - body
+    - 8
+    - 8
+  label: 序論
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0552_LC_002-mulu-3
+    span:
+    - body
+    - 10
+    - 10
+  label: 一　內容
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0552_LC_002-mulu-4
+    span:
+    - body
+    - 2422
+    - 2422
+  label: 二　資料
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0552_LC_002-mulu-5
+    span:
+    - body
+    - 7093
+    - 7093
+  label: 三　研究方法
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0552_LC_002-mulu-6
+    span:
+    - body
+    - 9971
+    - 9971
+  label: 四　有關著述
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0552_LC_002-mulu-7
+    span:
+    - body
+    - 10611
+    - 10611
+  label: 第一講　佛學的初傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0552_LC_002-mulu-8
+    span:
+    - body
+    - 17650
+    - 17650
+  label: 第二講　西域傳本佛典的廣譯
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0552_LC_002-mulu-9
+    span:
+    - body
+    - 23643
+    - 23643
+  label: 第三講　般若理論的研究
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0552_LC_002-mulu-10
+    span:
+    - body
+    - 36476
+    - 36476
+  label: 第四講　禪數學的重興
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0552_LC_002-mulu-11
+    span:
+    - body
+    - 47786
+    - 47786
+  label: 第五講　關河所傳大乘龍樹學
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0552_LC_002-mulu-12
+    span:
+    - body
+    - 61706
+    - 61706
+  label: 第六講　南北各家師說（上）
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0552_LC_002-mulu-13
+    span:
+    - body
+    - 76548
+    - 76548
+  label: 第七講　南北各家師說（下）
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0552_LC_002-mulu-14
+    span:
+    - body
+    - 88514
+    - 88514
+  label: 第八講　宗派的興起及其發展
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0552_LC_002-mulu-15
+    span:
+    - body
+    - 114879
+    - 114879
+  label: 第九講　南北宗禪學的流行
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0552_LC_002-mulu-16
+    span:
+    - body
+    - 149111
+    - 149111
+  label: 餘論——宋明佛家義學的變化與歸趣
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0552_LC_002-mulu-17
+    span:
+    - body
+    - 154648
+    - 154648
+  label: 附錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0552_LC_002-mulu-18
+    span:
+    - body
+    - 154650
+    - 154650
+  label: 四十二章經抄出的年代
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0552_LC_002-mulu-19
+    span:
+    - body
+    - 158696
+    - 158696
+  label: 安世高
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0552_LC_002-mulu-20
+    span:
+    - body
+    - 160884
+    - 160884
+  label: 支婁迦讖
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0552_LC_002-mulu-21
+    span:
+    - body
+    - 162354
+    - 162354
+  label: 支謙
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0552_LC_002-mulu-22
+    span:
+    - body
+    - 164392
+    - 164392
+  label: 朱士行
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0552_LC_002-mulu-23
+    span:
+    - body
+    - 165348
+    - 165348
+  label: 竺法護
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0552_LC_002-mulu-24
+    span:
+    - body
+    - 167258
+    - 167258
+  label: 毗曇的文獻源流——《阿毗曇心論講要》序言之一
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0552_LC_002-mulu-25
+    span:
+    - body
+    - 169734
+    - 169734
+  label: 談談有關初期禪宗思想的幾個問題
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0552_LC_002-mulu-26
+    span:
+    - body
+    - 172389
+    - 172389
+  label: 三論宗——隋代佛家兩宗學說略述之一
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0552_LC_002-mulu-27
+    span:
+    - body
+    - 172404
+    - 172404
+  label: 一　三論宗思想的淵源
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0552_LC_002-mulu-28
+    span:
+    - body
+    - 173406
+    - 173406
+  label: 二　創宗者吉藏
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0552_LC_002-mulu-29
+    span:
+    - body
+    - 174199
+    - 174199
+  label: 三　宗本義的二諦說
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0552_LC_002-mulu-30
+    span:
+    - body
+    - 175434
+    - 175434
+  label: 四　判教和中觀
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0552_LC_002-mulu-31
+    span:
+    - body
+    - 176566
+    - 176566
+  label: 五　歸於無得的方法論
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0552_LC_002-mulu-32
+    span:
+    - body
+    - 177709
+    - 177709
+  label: 六　典據方面的略評
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0552_LC_002-mulu-33
+    span:
+    - body
+    - 179399
+    - 179399
+  label: 七　思想方面的略評
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0552_LC_002-mulu-34
+    span:
+    - body
+    - 180369
+    - 180369
+  label: 天台宗——隋代佛家兩宗學說略述之二
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0552_LC_002-mulu-35
+    span:
+    - body
+    - 180384
+    - 180384
+  label: 一　主要思想的來源
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0552_LC_002-mulu-36
+    span:
+    - body
+    - 181629
+    - 181629
+  label: 二　慧思的實相說
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0552_LC_002-mulu-37
+    span:
+    - body
+    - 182859
+    - 182859
+  label: 三　智顗的實相說
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0552_LC_002-mulu-38
+    span:
+    - body
+    - 184327
+    - 184327
+  label: 四　判教
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0552_LC_002-mulu-39
+    span:
+    - body
+    - 186020
+    - 186020
+  label: 慈恩宗——唐代佛家六宗學說略述之一
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0552_LC_002-mulu-40
+    span:
+    - body
+    - 186035
+    - 186035
+  label: 一　唐初佛學和玄奘
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0552_LC_002-mulu-41
+    span:
+    - body
+    - 187147
+    - 187147
+  label: 二　玄奘遊印之所學
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0552_LC_002-mulu-42
+    span:
+    - body
+    - 188467
+    - 188467
+  label: 三　玄奘的傳譯
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0552_LC_002-mulu-43
+    span:
+    - body
+    - 190275
+    - 190275
+  label: 四　慈恩宗義一——五種姓
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0552_LC_002-mulu-44
+    span:
+    - body
+    - 192318
+    - 192318
+  label: 五　慈恩宗義二——依與轉依
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0552_LC_002-mulu-45
+    span:
+    - body
+    - 193468
+    - 193468
+  label: 六　慈恩宗義三——教與觀
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0552_LC_002-mulu-46
+    span:
+    - body
+    - 194534
+    - 194534
+  label: 七　慈恩宗對於因明的發展
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0552_LC_002-mulu-47
+    span:
+    - body
+    - 195755
+    - 195755
+  label: 八　慈恩宗的盛衰
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0552_LC_002-mulu-48
+    span:
+    - body
+    - 196944
+    - 196944
+  label: 華嚴宗——唐代佛家六宗學說略述之二
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0552_LC_002-mulu-49
+    span:
+    - body
+    - 196959
+    - 196959
+  label: 一　華嚴宗思想的來源
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0552_LC_002-mulu-50
+    span:
+    - body
+    - 198498
+    - 198498
+  label: 二　智儼和賢首
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0552_LC_002-mulu-51
+    span:
+    - body
+    - 200045
+    - 200045
+  label: 三　五教的判釋
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0552_LC_002-mulu-52
+    span:
+    - body
+    - 201766
+    - 201766
+  label: 四　六相和十玄
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0552_LC_002-mulu-53
+    span:
+    - body
+    - 203404
+    - 203404
+  label: 五　略評
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0552_LC_002-mulu-54
+    span:
+    - body
+    - 206410
+    - 206410
+  label: 禪　宗——唐代佛家六宗學說略述之三
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0552_LC_002-mulu-55
+    span:
+    - body
+    - 206424
+    - 206424
+  label: 一　禪宗思想的源流
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0552_LC_002-mulu-56
+    span:
+    - body
+    - 208626
+    - 208626
+  label: 二　幾種禪宗要點的思想
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0552_LC_002-mulu-57
+    span:
+    - body
+    - 210695
+    - 210695
+  label: 三　禪和生活
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0552_LC_002-mulu-58
+    span:
+    - body
+    - 213161
+    - 213161
+  label: 四　略評
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0552_LC_002-mulu-59
+    span:
+    - body
+    - 215209
+    - 215209
+  label: 宋代佛教
+  type: mulu
+  level: 1
+hash: sha256:eb6a84ab8b900a83aa22f91fcd0d697e56871043623895eb45da1cc4a97f9c97
