@@ -18,11 +18,11 @@ editions:
 - short: LC
 assets:
   parts:
-  - {seq: 0, filename: KR6v0552_000.yaml, hash: 'sha256:2e62258dc1dc832e3c69e5ad37fe31edea735ae7c94867fe659af5cbafe87991'}
-  - {seq: 2, filename: KR6v0552_002.yaml, hash: 'sha256:694bcf51e375a3bb0362534404a51a46869d8388292e139204b07fa903b9b29f'}
+  - {seq: 0, filename: KR6v0552_000.yaml, hash: 'sha256:01910a2c28a8d0347435438339f60a9a41d7d91bf0b8f4075fa7d35959910c02'}
+  - {seq: 2, filename: KR6v0552_002.yaml, hash: 'sha256:cf707fdf068f0d22f51073bc98cdc235511a4cf4b51037710057b76c3738c389'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6v0552_000.markers.yaml, hash: 'sha256:f2cc2275df0603f016735d9e1dbb89705abf1a60442b7f0f3f7976f6897a4fd1'}
-  - {seq: 2, role: markers, filename: assets/KR6v0552_002.markers.yaml, hash: 'sha256:867314e512bcf901933dabcb2fb999854cd30f79cf8eaa5301f0b0bff79dc379'}
+  - {seq: 0, role: markers, filename: assets/KR6v0552_000.markers.yaml, hash: 'sha256:a8c3d3a70327d333fa17bfa3da7e4f58aaf9d65dc2dc2c67446fa3a3da7bc936'}
+  - {seq: 2, role: markers, filename: assets/KR6v0552_002.markers.yaml, hash: 'sha256:6241ae575271c0d498c91ad44772999c0b3c64cb17ae131745b06c1da9fe8817'}
 table_of_contents:
 - ref:
     seq: 0
@@ -684,7 +684,4 @@ table_of_contents:
   label: 宋代佛教
   type: mulu
   level: 1
-hash: sha256:46fb679fac53ba0620ce2ec0f861fb5db020761f83cf0e1792a79abe2400956c
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:e5f7390ac8969d39cee3ce7952477a68c16302f6a54d563be56667bc37dfdc31
