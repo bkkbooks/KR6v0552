@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6v0552/v1
 canonical_location: https://kanripo.org/bkk/KR6v0552/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 中國佛學源流略講
   source:
@@ -18,11 +18,11 @@ editions:
 - short: LC
 assets:
   parts:
-  - {seq: 0, filename: KR6v0552_000.yaml, hash: 'sha256:01910a2c28a8d0347435438339f60a9a41d7d91bf0b8f4075fa7d35959910c02'}
-  - {seq: 2, filename: KR6v0552_002.yaml, hash: 'sha256:cf707fdf068f0d22f51073bc98cdc235511a4cf4b51037710057b76c3738c389'}
+  - {seq: 0, filename: KR6v0552_000.yaml, hash: 'sha256:49133f3ee80569df2237d44dc44487899c2e7d45d8327dc4cf47b89b73b98dbe'}
+  - {seq: 2, filename: KR6v0552_002.yaml, hash: 'sha256:e22496e2c7f6197dc1007903cd76d1c1f54eb472061cc13ced8dde3093ca8167'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6v0552_000.markers.yaml, hash: 'sha256:a8c3d3a70327d333fa17bfa3da7e4f58aaf9d65dc2dc2c67446fa3a3da7bc936'}
-  - {seq: 2, role: markers, filename: assets/KR6v0552_002.markers.yaml, hash: 'sha256:6241ae575271c0d498c91ad44772999c0b3c64cb17ae131745b06c1da9fe8817'}
+  - {seq: 0, role: markers, filename: assets/KR6v0552_000.markers.yaml, hash: 'sha256:c2d8c7826e64a6dec25552924cf49b977749d26eaf9aa48398ddfc2b812e65bc'}
+  - {seq: 2, role: markers, filename: assets/KR6v0552_002.markers.yaml, hash: 'sha256:6c615b082f5dcc5d685f51bd0c14a7be462112c455a482f9bf23ac4252a216a2'}
 table_of_contents:
 - ref:
     seq: 0
@@ -684,4 +684,7 @@ table_of_contents:
   label: 宋代佛教
   type: mulu
   level: 1
-hash: sha256:e5f7390ac8969d39cee3ce7952477a68c16302f6a54d563be56667bc37dfdc31
+hash: sha256:f9c9c0a5f018e3f961c42ea7b42515c660511709be59d1a1f009feb4b963e931
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
