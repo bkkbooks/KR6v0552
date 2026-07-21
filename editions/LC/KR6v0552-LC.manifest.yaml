@@ -19,17 +19,17 @@ metadata:
     short: LC
 assets:
   parts:
-  - {seq: 0, filename: KR6v0552_000-LC.yaml, hash: 'sha256:01910a2c28a8d0347435438339f60a9a41d7d91bf0b8f4075fa7d35959910c02'}
+  - {seq: 0, filename: KR6v0552_000-LC.yaml, hash: 'sha256:13be8bb12a155dfa5584e6e7eaa9e4aa136fd7eac85222237791dde0abdb3202'}
   - {seq: 2, filename: KR6v0552_002-LC.yaml, hash: 'sha256:cf707fdf068f0d22f51073bc98cdc235511a4cf4b51037710057b76c3738c389'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6v0552_000-LC.markers.yaml, hash: 'sha256:09c44ff6d8c54ad6c769515bbf01a9c151ad2ac0f0f42f2e61a683247eb7d4c6'}
+  - {seq: 0, role: markers, filename: assets/KR6v0552_000-LC.markers.yaml, hash: 'sha256:7057f51ffcfa2a05bb1ee5b61fb0fdc456a942ad0566de6efb8130ec348b25c0'}
   - {seq: 2, role: markers, filename: assets/KR6v0552_002-LC.markers.yaml, hash: 'sha256:32484c5cf9d9e725caa95a2967630916c0027080db25bbe467dbaa331c300482'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6v0552_LC_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 作者簡介
@@ -39,7 +39,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0552_LC_000-mulu-2
     span:
-    - front
+    - body
     - 138
     - 138
   label: 絕世天資佛學啟蒙
@@ -49,7 +49,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0552_LC_000-mulu-3
     span:
-    - front
+    - body
     - 559
     - 559
   label: 金陵事師創新講學
@@ -59,7 +59,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0552_LC_000-mulu-4
     span:
-    - front
+    - body
     - 1194
     - 1194
   label: 勤奮研究揚名國際
@@ -69,7 +69,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0552_LC_000-mulu-5
     span:
-    - front
+    - body
     - 1615
     - 1615
   label: 著述研究為教忘我
@@ -79,7 +79,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0552_LC_000-mulu-6
     span:
-    - front
+    - body
     - 2278
     - 2278
   label: 振響當世流韻未來
@@ -685,4 +685,4 @@ table_of_contents:
   label: 宋代佛教
   type: mulu
   level: 1
-hash: sha256:eb6a84ab8b900a83aa22f91fcd0d697e56871043623895eb45da1cc4a97f9c97
+hash: sha256:f6ac3747a1a0591cdf480a1522e7c6ef21fce96e2dec325c7c973ccd7f9bd722

@@ -18,17 +18,17 @@ editions:
 - short: LC
 assets:
   parts:
-  - {seq: 0, filename: KR6v0552_000.yaml, hash: 'sha256:49133f3ee80569df2237d44dc44487899c2e7d45d8327dc4cf47b89b73b98dbe'}
+  - {seq: 0, filename: KR6v0552_000.yaml, hash: 'sha256:5b4cbfeacf1bd078f471091bb0d355cc4c8ec7aaadc0fad67ab8e6ae19c0f135'}
   - {seq: 2, filename: KR6v0552_002.yaml, hash: 'sha256:e22496e2c7f6197dc1007903cd76d1c1f54eb472061cc13ced8dde3093ca8167'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6v0552_000.markers.yaml, hash: 'sha256:c2d8c7826e64a6dec25552924cf49b977749d26eaf9aa48398ddfc2b812e65bc'}
+  - {seq: 0, role: markers, filename: assets/KR6v0552_000.markers.yaml, hash: 'sha256:47837075b0ce057a050c88fad7bc2746b93dc538c8c3a6feba25db3a12c0a764'}
   - {seq: 2, role: markers, filename: assets/KR6v0552_002.markers.yaml, hash: 'sha256:6c615b082f5dcc5d685f51bd0c14a7be462112c455a482f9bf23ac4252a216a2'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6v0552_LC_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 作者簡介
@@ -38,7 +38,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0552_LC_000-mulu-2
     span:
-    - front
+    - body
     - 138
     - 138
   label: 絕世天資佛學啟蒙
@@ -48,7 +48,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0552_LC_000-mulu-3
     span:
-    - front
+    - body
     - 559
     - 559
   label: 金陵事師創新講學
@@ -58,7 +58,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0552_LC_000-mulu-4
     span:
-    - front
+    - body
     - 1194
     - 1194
   label: 勤奮研究揚名國際
@@ -68,7 +68,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0552_LC_000-mulu-5
     span:
-    - front
+    - body
     - 1615
     - 1615
   label: 著述研究為教忘我
@@ -78,7 +78,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0552_LC_000-mulu-6
     span:
-    - front
+    - body
     - 2278
     - 2278
   label: 振響當世流韻未來
@@ -684,7 +684,7 @@ table_of_contents:
   label: 宋代佛教
   type: mulu
   level: 1
-hash: sha256:f9c9c0a5f018e3f961c42ea7b42515c660511709be59d1a1f009feb4b963e931
+hash: sha256:377239a4105c638c8e85831c3df0ab2c476bc836865e0e45c2db16fe557aa2f8
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
